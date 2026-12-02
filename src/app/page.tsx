@@ -309,7 +309,7 @@ export default function HomePage() {
         <section className="mx-auto max-w-6xl px-4 pb-4 sm:px-6" aria-labelledby="sock-calculator-heading">
           <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 dark:border-rose-800 dark:bg-rose-900/20 sm:flex sm:items-center sm:justify-between sm:gap-8 sm:p-8">
             <div className="max-w-3xl">
-              <p className="text-sm font-semibold uppercase tracking-wider text-rose-600 dark:text-rose-300">Also featured</p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-rose-700 dark:text-rose-300">Also featured</p>
               <h2 id="sock-calculator-heading" className="mt-2 text-2xl font-display font-bold text-bark-800 dark:text-cream-100">
                 Sock Calculator
               </h2>
