@@ -85,7 +85,7 @@ export default function IncDecCalculatorTool() {
       {/* Results */}
       <div aria-live="polite" aria-atomic="true">
       {validationMessage ? (
-        <div role="alert" className="p-4 bg-rose-50 dark:bg-rose-900/10 border border-rose-200 dark:border-rose-800 rounded-xl text-rose-600 dark:text-rose-400 text-sm">
+        <div role="alert" className="p-4 bg-rose-50 dark:bg-rose-900/10 border border-rose-200 dark:border-rose-800 rounded-xl text-rose-700 dark:text-rose-400 text-sm">
           {validationMessage}
         </div>
       ) : result ? (
