@@ -5,10 +5,10 @@ import AnswerBlock from "@/components/AnswerBlock";
 import YarnCalculatorTool from "./YarnCalculatorTool";
 
 const description =
-  "Measure a swatch and enter a flat project size to estimate yardage and whole-skein counts from your yarn label. Free yarn calculator.";
+  "Free yarn calculator: measure a swatch, enter your project size, and get the yardage and whole-skein count you need for blankets and other flat projects, worked out from your yarn label.";
 
 export const metadata: Metadata = {
-  title: { absolute: "Yarn Calculator: How Many Skeins Do I Need?" },
+  title: { absolute: "Yarn Calculator: How Much Yarn Do I Need?" },
   description,
   keywords: [
     "measured swatch yarn calculator",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Jason Ramirez", url: "https://fibertools.app/about" }],
   openGraph: {
-    title: "Yarn Calculator: How Many Skeins Do I Need?",
+    title: "Yarn Calculator: How Much Yarn Do I Need?",
     description,
     url: "https://fibertools.app/yarn-calculator",
     images: [{
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yarn Calculator: How Many Skeins Do I Need?",
+    title: "Yarn Calculator: How Much Yarn Do I Need?",
     description,
     images: ["https://fibertools.app/og-image.png"],
   },
