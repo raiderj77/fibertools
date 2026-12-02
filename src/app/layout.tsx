@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import ServiceWorkerRegistration from "@/components/ServiceWorkerRegistration";
 import InstallPrompt from "@/components/InstallPrompt";
 import CookieConsent from "@/components/CookieConsent";
+import UmamiAnalytics from "@/components/UmamiAnalytics";
 import AffiliateClickTracker from "@/components/AffiliateClickTracker";
 import SiteOnly from "@/components/SiteOnly";
 import { OrganizationSchema } from "@/components/StructuredData";
@@ -115,6 +116,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
+        <UmamiAnalytics />
         <OrganizationSchema />
       </head>
       <body className="font-sans antialiased min-h-screen flex flex-col">
