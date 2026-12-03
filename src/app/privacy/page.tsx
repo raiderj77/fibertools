@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
         Privacy Policy
       </h1>
       <p className="text-sm text-bark-500 dark:text-cream-400 mb-8">
-        Last updated: August 29, 2026
+        Last updated: December 2, 2026
         <br />Analytics consent clarification: October 13, 2026
       </p>
 
@@ -71,6 +71,20 @@ export default function PrivacyPolicyPage() {
             long sessions last, and general geographic region. GA4 uses
             first-party cookies. We have IP anonymization enabled. No personally
             identifiable information is collected through analytics.
+          </p>
+          <p>
+            <strong>Analytics (Umami):</strong> We also use Umami, an
+            open-source usage counter that we host ourselves on our own
+            server. Like Google Analytics on this site, Umami loads only
+            after you choose to allow analytics. Umami does not use cookies
+            or local storage. For each visit it records the page viewed, the
+            referring page, the browser and device type, language, screen
+            size, and the approximate country or region derived from your IP
+            address; the IP address itself is not stored. It does not record
+            calculator inputs or anything you type into a form, and it does
+            not track you across other websites. We use this aggregate data
+            only to see which pages and tools are used. It is not shared
+            with or sold to any third party.
           </p>
           <p>
             <strong>Advertising (Google AdSense):</strong> If and when ads are
@@ -186,8 +200,8 @@ export default function PrivacyPolicyPage() {
             Cookies and Tracking Technologies
           </h2>
           <p>
-            Google Analytics is optional. FiberTools does not download the Google
-              Analytics script until you choose to allow analytics. This choice does
+            Analytics is optional. FiberTools does not download the Google
+              Analytics script or load Umami until you choose to allow analytics. This choice does
               not authorize advertising. Ads remain off, and previously saved advertising
               grants from this banner are reset to denied while preserving your analytics
               choice. Any future advertising requires a separate consent process. For full details, see
@@ -299,6 +313,11 @@ export default function PrivacyPolicyPage() {
               )
             </li>
             <li>
+              <strong>Umami</strong>, website analytics software we host
+              ourselves on our own server, so no third party receives this
+              usage data (loaded only after you allow analytics)
+            </li>
+            <li>
               <strong>Google AdSense</strong>, configured for advertising but not currently enabled (
               <a
                 href="https://policies.google.com/technologies/ads"
@@ -399,7 +418,8 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>
             Analytics data is retained according to Google Analytics settings
-            (14 months). FiberTools does not maintain a customer-account database.
+            (14 months). Umami usage data is stored on the server we host it
+            on. FiberTools does not maintain a customer-account database.
             Beehiiv stores information submitted through the optional newsletter
             form as described above. For Designer Pattern Preflight, the owner manually
             removes the stored share link, comments, internal notes, and customer submission
