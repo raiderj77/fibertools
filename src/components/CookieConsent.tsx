@@ -363,7 +363,7 @@ export default function CookieConsent({ adsenseEnabled }: { adsenseEnabled: bool
               {gpcActive ? (
                 <>Your browser&apos;s Global Privacy Control signal is active, so analytics and advertising remain off. </>
               ) : (
-                <>With your permission, Google Analytics helps us understand which tools and product
+                <>With your permission, Google Analytics and our self-hosted Umami counter help us understand which tools and product
                   recommendations are useful. Calculator inputs and email addresses are never included in
                   analytics events. Allowing analytics does not allow advertising; ads remain off. </>
               )}

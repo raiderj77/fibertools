@@ -29,7 +29,7 @@ export default function CookiePolicyPage() {
         Cookie Policy
       </h1>
       <p className="text-sm text-bark-500 dark:text-cream-400 mb-8">
-        Last updated: August 26, 2026
+        Last updated: December 2, 2026
         <br />Analytics consent clarification: October 13, 2026
       </p>
 
@@ -105,6 +105,24 @@ export default function CookiePolicyPage() {
 
         <section>
           <h2 className="text-xl font-semibold text-bark-800 dark:text-cream-100">
+            Analytics Without Cookies (Umami)
+          </h2>
+          <p>
+            With your permission, FiberTools also runs Umami, an open-source
+            usage counter that we host ourselves on our own server. Umami sets
+            no cookies and uses no local storage, so it does not appear in the
+            table above. It loads only after you allow analytics, under the
+            same choice that controls Google Analytics. For each visit it
+            records the page viewed, the referring page, the browser and
+            device type, language, screen size, and the approximate country or
+            region derived from your IP address; the IP address itself is not
+            stored. It does not record calculator inputs or anything you type
+            into a form, and it does not track you across other websites.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-xl font-semibold text-bark-800 dark:text-cream-100">
             Local Storage and Preferences
           </h2>
           <p>
@@ -145,7 +163,10 @@ export default function CookiePolicyPage() {
           </p>
           <p>
             <strong>Non-essential (analytics &amp; advertising):</strong> Google
-            Analytics and, if enabled after approval, AdSense cookies are non-essential.
+            Analytics cookies are non-essential, and the self-hosted Umami
+            counter described above (which sets no cookies) runs only under the
+            same analytics choice. If enabled after approval, AdSense cookies
+            are non-essential too.
             The analytics choice does not authorize advertising. Ads remain off. Older
             advertising grants from this banner are reset to denied without changing a valid
             analytics choice; any future advertising requires a separate consent process.
@@ -173,6 +194,10 @@ export default function CookiePolicyPage() {
             <li>
               If you decline, the scripts are not loaded and no Google tracking
               cookies are set by FiberTools
+            </li>
+            <li>
+              Umami follows the same rule: it does not load before you consent,
+              and it never sets cookies
             </li>
           </ul>
         </section>
