@@ -712,7 +712,7 @@ test("public product, privacy, and terms copy describe first-party private deliv
   assert.match(productPage, /Do not share your download link/);
   assert.match(productPage, /href="mailto:hello@fibertools\.app"/);
   assert.match(productPage, /href="\/terms#fiber-project-planning-pack"/);
-  assert.match(privacy, /Last updated: August 29, 2026/);
+  assert.match(privacy, /Last updated: December 2, 2026/);
   assert.match(privacy, /uses it only to provide the private PDF download/);
   assert.match(privacy, /does not put[\s\S]*Checkout Session ID[\s\S]*into analytics events/);
   assert.match(
