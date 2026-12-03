@@ -171,8 +171,8 @@ test("keeps priority search snippets specific to what each existing page deliver
   assert.match(gaugePage, /scale one entered stitch or row count/);
   assert.doesNotMatch(gaugePage, /for any pattern size/);
 
-  assert.match(yarnPage, /Yarn Calculator: How Many Skeins Do I Need\?/);
-  assert.match(yarnPage, /estimate yardage and whole-skein counts/);
+  assert.match(yarnPage, /Yarn Calculator: How Much Yarn Do I Need\?/);
+  assert.match(yarnPage, /get the yardage and whole-skein count you need/);
   assert.doesNotMatch(yarnPage, /get exact yardage/);
 
   assert.match(bestCrochetHooksPage, /Crochet Hook Selection Guide: Size & Gauge \| FiberTools/);

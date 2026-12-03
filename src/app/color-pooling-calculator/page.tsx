@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "color sequence stitch grid",
   ],
   openGraph: {
-    title: "Planned Color Pooling Sequence Preview",
+    title: "Planned Color Pooling Calculator: Stitch Preview",
     description,
     url: "https://fibertools.app/color-pooling-calculator",
     images: [{
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Planned Color Pooling Sequence Preview",
+    title: "Planned Color Pooling Calculator: Stitch Preview",
     description,
     images: ["https://fibertools.app/og-image.png"],
   },
