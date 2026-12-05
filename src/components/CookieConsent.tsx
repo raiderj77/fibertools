@@ -25,6 +25,14 @@ const ADSENSE_CLIENT_ID = "ca-pub-7171402107622932";
 // Analytics on FiberTools is the self-hosted Umami counter only. It loads
 // through UmamiAnalytics, which applies this same stored consent and GPC
 // checks itself; this banner owns the consent record and the choices UI.
+// Every application of a consent state also updates an in-memory flag, so a
+// withdrawal still governs this page even if the storage write fails and a
+// stale grant remains readable; the shared analytics sender enforces it.
+function applyInMemoryConsent(analytics: ConsentStatus) {
+  if (typeof window !== "undefined") {
+    window.fibertoolsAnalyticsAllowed = analytics === "granted";
+  }
+}
 function AdsenseScript() {
   return (
     <Script
@@ -42,6 +50,7 @@ export default function CookieConsent({ adsenseEnabled }: { adsenseEnabled: bool
   const [gpcActive, setGpcActive] = useState(false);
 
   function saveConsent(nextConsent: ConsentState, closeChoices = true) {
+    applyInMemoryConsent(nextConsent.analytics);
     try {
       localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(nextConsent));
     } catch {
@@ -96,6 +105,7 @@ export default function CookieConsent({ adsenseEnabled }: { adsenseEnabled: bool
     } catch {
       // Corrupted data, show banner again
       try { localStorage.removeItem(CONSENT_STORAGE_KEY); } catch { /* Storage may be blocked. */ }
+      applyInMemoryConsent("denied");
       setConsent(null);
       setVisible(true);
     }
@@ -123,8 +133,12 @@ export default function CookieConsent({ adsenseEnabled }: { adsenseEnabled: bool
         setGpcActive(false);
         // Persist migrations only when needed, avoiding a cross-tab write loop.
         if (event.newValue !== JSON.stringify(parsed)) saveConsent(parsed, false);
-        else setConsent(parsed);
+        else {
+          applyInMemoryConsent(parsed.analytics);
+          setConsent(parsed);
+        }
       } catch {
+        applyInMemoryConsent("denied");
         setConsent(null);
         setVisible(true);
       }

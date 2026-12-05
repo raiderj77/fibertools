@@ -70,6 +70,27 @@ test("analytics events route only to the self-hosted Umami counter", () => {
   assert.match(layout, /<UmamiAnalytics \/>/);
 });
 
+test("an in-memory withdrawal blocks sends even when a stale grant remains stored", async () => {
+  const { sendAnalyticsEvent } = await import("../src/lib/analytics-sender.mjs");
+  const calls = [];
+  globalThis.window = {
+    fibertoolsAnalyticsAllowed: false,
+    umami: { track: (...args) => calls.push(args) },
+  };
+  try {
+    assert.equal(sendAnalyticsEvent("affiliate_click", { merchant: "amazon" }), false);
+    assert.deepEqual(calls, []);
+
+    globalThis.window.fibertoolsAnalyticsAllowed = true;
+    assert.equal(sendAnalyticsEvent("affiliate_click", { merchant: "amazon" }), true);
+    assert.deepEqual(calls, [["affiliate_click", { merchant: "amazon" }]]);
+  } finally {
+    delete globalThis.window;
+  }
+  assert.match(cookieConsent, /window\.fibertoolsAnalyticsAllowed = analytics === "granted"/);
+  assert.match(fixedAnalytics, /window\.fibertoolsAnalyticsAllowed === false/);
+});
+
 test("recognizes only the explicit FiberTools GPC cookie", () => {
   assert.equal(hasGPCConsentCookie("empire_gpc=1"), true);
   assert.equal(hasGPCConsentCookie("theme=dark; empire_gpc=1; session=abc"), true);

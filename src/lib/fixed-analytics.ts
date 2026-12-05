@@ -38,6 +38,9 @@ const ALLOWED_EVENT_SLUGS: Readonly<Record<FixedAnalyticsEvent, readonly FixedAn
 
 export function hasCurrentAnalyticsConsent(): boolean {
   if (detectGPCClient()) return false;
+  // A same-page withdrawal recorded in memory wins over a stale stored
+  // grant when the storage write that should have replaced it failed.
+  if (typeof window !== "undefined" && window.fibertoolsAnalyticsAllowed === false) return false;
 
   try {
     const stored = window.localStorage.getItem("cookie_consent");

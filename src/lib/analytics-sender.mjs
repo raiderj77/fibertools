@@ -8,6 +8,10 @@
 
 export function getAnalyticsTracker() {
   if (typeof window === "undefined") return undefined;
+  // In-memory denial wins over a stale stored grant: if a visitor withdraws
+  // consent but the storage write fails, CookieConsent has already recorded
+  // the withdrawal on this flag, and no event may be sent against it.
+  if (window.fibertoolsAnalyticsAllowed === false) return undefined;
   const umami = window.umami;
   if (!umami || typeof umami.track !== "function") return undefined;
   return (event, properties) => {
