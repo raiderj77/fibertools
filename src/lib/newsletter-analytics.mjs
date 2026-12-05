@@ -4,14 +4,14 @@ export function recordNewsletterSignupSuccess({
   source,
   storage,
   gpcActive,
-  getGtag,
+  getTracker,
 }) {
   if (gpcActive || !hasAnalyticsConsent(storage)) return false;
 
-  const gtag = getGtag();
-  if (typeof gtag !== "function") return false;
+  const tracker = getTracker();
+  if (typeof tracker !== "function") return false;
 
-  gtag("event", "newsletter_signup_success", {
+  tracker("newsletter_signup_success", {
     signup_source: source,
   });
   return true;

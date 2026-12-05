@@ -1,4 +1,5 @@
 import { detectGPCClient } from "@/lib/gpc";
+import { sendAnalyticsEvent } from "@/lib/analytics-sender.mjs";
 
 export type FixedAnalyticsEvent =
   | "planning_pack_page_view"
@@ -37,6 +38,9 @@ const ALLOWED_EVENT_SLUGS: Readonly<Record<FixedAnalyticsEvent, readonly FixedAn
 
 export function hasCurrentAnalyticsConsent(): boolean {
   if (detectGPCClient()) return false;
+  // A same-page withdrawal recorded in memory wins over a stale stored
+  // grant when the storage write that should have replaced it failed.
+  if (typeof window !== "undefined" && window.fibertoolsAnalyticsAllowed === false) return false;
 
   try {
     const stored = window.localStorage.getItem("cookie_consent");
@@ -50,10 +54,9 @@ export function trackFixedEvent(
   event: FixedAnalyticsEvent,
   payload: Readonly<{ slug: FixedAnalyticsSlug }>,
 ): boolean {
-  if (typeof window === "undefined" || typeof window.gtag !== "function") return false;
+  if (typeof window === "undefined") return false;
   if (Object.keys(payload).length !== 1 || !ALLOWED_EVENT_SLUGS[event]?.includes(payload.slug)) return false;
   if (!hasCurrentAnalyticsConsent()) return false;
 
-  window.gtag("event", event, { content_slug: payload.slug });
-  return true;
+  return sendAnalyticsEvent(event, { content_slug: payload.slug });
 }

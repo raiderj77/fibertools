@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { detectGPCClient } from "@/lib/gpc";
+import { getAnalyticsTracker } from "@/lib/analytics-sender.mjs";
 import {
   createToolCompletionTracker,
   shouldStartToolCompletionTracker,
@@ -31,7 +32,7 @@ export default function useToolCompletion(
         getItem: (key: string) => window.localStorage.getItem(key),
       },
       getGpcActive: () => detectGPCClient(),
-      getGtag: () => window.gtag,
+      getTracker: getAnalyticsTracker,
       addEventListener: (name: string, listener: EventListener) =>
         window.addEventListener(name, listener),
       removeEventListener: (name: string, listener: EventListener) =>

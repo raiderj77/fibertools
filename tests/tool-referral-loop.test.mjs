@@ -42,7 +42,7 @@ test("tracks one privacy-minimized completion and exposes result sharing on sele
   const tracker = read("src/lib/tool-completion-tracker.mjs");
   assert.match(
     tracker,
-    /gtag\("event", "tool_completion", \{\s*tool_slug: toolSlug,\s*\}\)/,
+    /tracker\("tool_completion", \{\s*tool_slug: toolSlug,\s*\}\)/,
   );
   assert.match(tracker, /hasAnalyticsConsent\(storage\)/);
 
@@ -119,14 +119,14 @@ function consentStorage(status) {
   };
 }
 
-function trackerHarness(initialConsent, initialGtag, initialGpc = false) {
+function trackerHarness(initialConsent, initialTracker, initialGpc = false) {
   const status = { current: initialConsent };
   const listeners = new Map();
   const timers = new Map();
   const calls = [];
   let timerSequence = 0;
-  let gtag = initialGtag
-    ? (...args) => calls.push(args)
+  let trackerFn = initialTracker
+    ? (event, properties) => calls.push([event, properties])
     : undefined;
   let gpcActive = initialGpc;
 
@@ -134,7 +134,7 @@ function trackerHarness(initialConsent, initialGtag, initialGpc = false) {
     toolSlug: "cast-on-calculator",
     storage: consentStorage(status),
     getGpcActive: () => gpcActive,
-    getGtag: () => gtag,
+    getTracker: () => trackerFn,
     addEventListener: (name, listener) => listeners.set(name, listener),
     removeEventListener: (name) => listeners.delete(name),
     setIntervalFn: (callback) => {
@@ -157,8 +157,8 @@ function trackerHarness(initialConsent, initialGtag, initialGpc = false) {
       status.current = "denied";
       listeners.get(CONSENT_CHANGED_EVENT)?.({ detail: { analytics: "denied" } });
     },
-    loadGtag() {
-      gtag = (...args) => calls.push(args);
+    loadTracker() {
+      trackerFn = (event, properties) => calls.push([event, properties]);
     },
     setGpc(active) {
       gpcActive = active;
@@ -182,7 +182,7 @@ test("requires an explicit current analytics grant", () => {
 test("does not send after consent is revoked while analytics loads", () => {
   const harness = trackerHarness("granted", false);
   harness.revoke();
-  harness.loadGtag();
+  harness.loadTracker();
   harness.runTimers();
   assert.deepEqual(harness.calls, []);
   harness.dispose();
@@ -191,11 +191,11 @@ test("does not send after consent is revoked while analytics loads", () => {
 test("sends once when consent is granted and analytics finishes loading", () => {
   const harness = trackerHarness("denied", false);
   harness.grant();
-  harness.loadGtag();
+  harness.loadTracker();
   harness.runTimers();
   harness.runTimers();
   assert.deepEqual(harness.calls, [
-    ["event", "tool_completion", { tool_slug: "cast-on-calculator" }],
+    ["tool_completion", { tool_slug: "cast-on-calculator" }],
   ]);
   harness.dispose();
 });
@@ -210,7 +210,7 @@ test("does not send with a stored grant while GPC is active", () => {
 test("stops a pending retry when GPC becomes active", () => {
   const harness = trackerHarness("granted", false);
   harness.setGpc(true);
-  harness.loadGtag();
+  harness.loadTracker();
   harness.runTimers();
   assert.deepEqual(harness.calls, []);
   harness.dispose();

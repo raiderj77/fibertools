@@ -1,4 +1,5 @@
 import { detectGPCClient } from "@/lib/gpc";
+import { sendAnalyticsEvent } from "@/lib/analytics-sender.mjs";
 
 type FabricAnalyticsEvent =
   | "fabric_tool_viewed"
@@ -32,8 +33,8 @@ function analyticsAllowed(): boolean {
 
 export function trackFabricEvent(event: FabricAnalyticsEvent, _properties: SafeEventProperties = {}): void {
   void _properties;
-  if (typeof window === "undefined" || !analyticsAllowed() || typeof window.gtag !== "function") return;
-  window.gtag("event", event, {
+  if (typeof window === "undefined" || !analyticsAllowed()) return;
+  sendAnalyticsEvent(event, {
     tool_slug: "fabric-substitute",
   });
 }

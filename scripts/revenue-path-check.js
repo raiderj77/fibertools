@@ -62,7 +62,7 @@ function validateDelegatedTrackingSource({ layoutSource, trackerSource }) {
     "Delegated tracker must avoid double-counting links with direct tracking",
   );
   assert.ok(
-    trackerSource.includes('window.gtag("event", "affiliate_click"'),
+    trackerSource.includes('sendAnalyticsEvent("affiliate_click"'),
     "Delegated tracker must emit affiliate_click",
   );
   for (const field of ["page_path", "placement", "content_type", "merchant", "product_category"]) {

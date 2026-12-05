@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { AMAZON_ASSOCIATE_TAG } from "@/lib/affiliate";
+import { sendAnalyticsEvent } from "@/lib/analytics-sender.mjs";
 import { hasCurrentAnalyticsConsent } from "@/lib/fixed-analytics";
 
 export default function AffiliateClickTracker() {
@@ -28,8 +29,8 @@ export default function AffiliateClickTracker() {
         return;
       }
 
-      if (hasCurrentAnalyticsConsent() && typeof window.gtag === "function") {
-        window.gtag("event", "affiliate_click", {
+      if (hasCurrentAnalyticsConsent()) {
+        sendAnalyticsEvent("affiliate_click", {
           page_path: window.location.pathname,
           placement: link.dataset.affiliatePlacement || "editorial-product-link",
           content_type: window.location.pathname.includes("calculator") ? "calculator" : "article",

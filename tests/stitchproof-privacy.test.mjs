@@ -8,7 +8,7 @@ const cookies = read("src/app/cookies/page.tsx");
 const terms = read("src/app/terms/page.tsx");
 
 test("privacy copy documents browser-local processing, opt-in storage, and exports", () => {
-  assert.match(privacy, /Last updated: December 2, 2026/);
+  assert.match(privacy, /Last updated: December 5, 2026/);
   assert.match(privacy, /Pattern text,[\s\S]*processed in your browser[\s\S]*not sent to FiberTools servers/);
   assert.match(privacy, /does not use session recording/);
   assert.match(privacy, /unless you explicitly choose to save it on[\s\S]*this device/);
@@ -22,7 +22,7 @@ test("privacy copy documents browser-local processing, opt-in storage, and expor
 });
 
 test("cookie copy separates explicit project storage from consent storage and exports", () => {
-  assert.match(cookies, /Last updated: December 2, 2026/);
+  assert.match(cookies, /Last updated: December 5, 2026/);
   assert.match(cookies, /empire_gpc/);
   assert.match(cookies, /stored in IndexedDB only when you explicitly/);
   assert.match(cookies, /does not sync between devices/);
