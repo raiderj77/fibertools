@@ -1242,6 +1242,201 @@ export const guides: Guide[] = [
       { title: "FiberTools: Cross Stitch Calculator inputs and model", url: "https://fibertools.app/cross-stitch-calculator" }
     ]
   },
+  {
+    slug: "crochet-blanket-sizes",
+    title: "Crochet Blanket Sizes: The Complete Chart in Inches and Centimeters",
+    description: "Every standard crochet blanket size from lovey to king in inches and centimeters, how bed sizes are worked out from the mattress plus a drop, and how to turn a size into a yarn amount with a checked example.",
+    toolSlug: "blanket-calculator",
+    date: "2026-12-05",
+    keywords: ["crochet blanket sizes", "crochet blanket size chart", "blanket sizes in inches", "baby blanket size crochet", "throw blanket size", "queen blanket size crochet"],
+    sections: [
+      {
+        heading: "The fast answer: crochet blanket sizes at a glance",
+        content: "The sizes crochet patterns use most often are: lovey 12 x 12 inches, stroller 30 x 36, receiving 40 x 40, crib 36 x 52, lapghan 36 x 48, throw 50 x 60, twin 66 x 90, full 80 x 90, queen 90 x 100, and king 108 x 100. These are conventions, not rules: published charts disagree by a few inches, and the right size is the one that fits your bed, sofa, or person. Pick a size below, then run it through the [blanket calculator](/blanket-calculator) with your own swatch to get a yarn amount for that exact size.",
+        markdown: true
+      },
+      {
+        heading: "What a blanket size is, and what it is not",
+        content: "A blanket size is a pair of finished dimensions, width by length, measured after blocking or the finishing your pattern specifies. It is not a yarn amount, a stitch count, or a guarantee about any particular bed: two blankets with the same finished size can use very different amounts of yarn depending on stitch pattern and gauge. Sizes answer the question \"how big\"; yardage is a separate calculation that starts from your measured swatch, which is why this guide treats them as two steps.",
+        markdown: true
+      },
+      {
+        heading: "The complete crochet blanket sizes chart",
+        content: "Measurements are width x length, finished size including a typical border. Centimeter values are the inch values converted at 2.54 cm per inch and rounded.\n\n| Blanket | Inches | Centimeters | Best for | Not for |\n| --- | --- | --- | --- | --- |\n| Lovey | 12 x 12 | 30 x 30 | A comfort square a baby can hold | Covering a baby |\n| Preemie | 18 x 24 | 46 x 61 | Small donation blankets | A full-size crib |\n| Stroller | 30 x 36 | 76 x 91 | Stroller and car seat cover | Floor play |\n| Receiving | 40 x 40 | 102 x 102 | Swaddling and wrapping | A toddler bed |\n| Crib | 36 x 52 | 91 x 132 | A standard 28 x 52 inch crib mattress, with drape | Loose bedding for a sleeping infant |\n| Toddler | 42 x 52 | 107 x 132 | Toddler beds and nap mats | An adult lap |\n| Lapghan | 36 x 48 | 91 x 122 | Laps in a chair or wheelchair | Covering a bed |\n| Throw | 50 x 60 | 127 x 152 | Sofas and reading chairs | A bed, except as a top layer |\n| Twin | 66 x 90 | 168 x 229 | A twin bed with a side drop | A queen bed |\n| Full / double | 80 x 90 | 203 x 229 | A full bed with a side drop | A twin bed (it will pool on the floor) |\n| Queen | 90 x 100 | 229 x 254 | A queen bed with a side drop | A king bed |\n| King | 108 x 100 | 274 x 254 | A king bed with a side drop | Small projects: this is the largest common make |\n\nSafety note for the crib row: loose blankets are not recommended for sleeping infants; a crib blanket is for supervised use, tummy time, and decoration unless your pediatric guidance says otherwise.",
+        markdown: true
+      },
+      {
+        heading: "How bed sizes are worked out: mattress plus drop",
+        content: "Bed blanket sizes come from the mattress plus a drop, the amount that hangs over each side. The method:\n\n- **Width:** mattress width + 2 x drop (one drop on each side).\n- **Length:** mattress length + 1 x drop (at the foot; the head end tucks under pillows).\n\nUS mattress sizes: twin 38 x 75 inches, twin XL 38 x 80, full 54 x 75, queen 60 x 80, king 76 x 80.\n\nWorked example, twin with a 14-inch drop: width = 38 + 2 x 14 = 66 inches. Length = 75 + 14 = 89 inches, which charts round to 90. That is exactly where the chart's twin 66 x 90 comes from. A shorter drop gives a coverlet that sits on top of the mattress; a longer drop reaches further down the sides. Measure your own bed and mattress thickness before treating any chart row as final.",
+        markdown: true
+      },
+      {
+        heading: "From a size to a yarn amount, with a checked example",
+        content: "A size alone cannot tell you how much yarn to buy; your stitch pattern and tension decide that. The reliable route is the swatch method: make a representative sample in your yarn and stitch, measure its area and the yarn it used, then scale by area. The [blanket calculator](/blanket-calculator) does this arithmetic with your numbers.\n\nWorked example with stated, hypothetical inputs. Planned throw: 50 x 60 inches = 3,000 square inches. Sample: 5 x 5 inches = 25 square inches, using 28 yards.\n\n| Step | Calculation | Result |\n| --- | --- | --- |\n| Area ratio | 3,000 / 25 | 120 |\n| Base yarn estimate | 120 x 28 yards | 3,360 yards |\n| With a chosen 10% allowance | 3,360 x 1.10 | 3,696 yards |\n| Skeins of 240 yards | 3,696 / 240 = 15.4, rounded up | 16 skeins |\n\nThe 10 percent allowance is a planning choice in this example, not a measured waste rate. Borders, fringe, and joining need their own sample or a pattern quantity, because they do not consume yarn at the body fabric's rate. For the full method, including how to measure swatch consumption honestly, see the [blanket yarn guide](/guides/blanket-yarn-guide).",
+        markdown: true
+      },
+      {
+        heading: "How to choose a size",
+        content: "- **For a baby gift:** receiving 40 x 40 is the most versatile; it swaddles, covers a stroller, and works as a floor mat. Best for gifting when you do not know the nursery setup.\n- **For a sofa:** throw 50 x 60 covers one person well; go to 60 x 72 (between the throw and twin rows) when two people share it.\n- **For a bed:** use the mattress-plus-drop method above with your real mattress, not the chart row, when the bed is extra deep or an unusual size.\n- **For charity and donation makes:** preemie and lapghan sizes are the most requested small formats; check the receiving organization's own size list first, because hospitals publish their own requirements.\n- **Not sure:** a throw is the lowest-regret default. It is useful in every room and big enough to feel generous.",
+        markdown: true
+      },
+      {
+        heading: "But what if my pattern lists a different size?",
+        content: "Follow your pattern. Designers round sizes to fit their stitch multiples, border plans, and the beds they measured, so a pattern's 52 x 62 inch \"throw\" is not wrong next to this chart's 50 x 60. The chart's job is planning before you have a pattern, comparing patterns against each other, and resizing: if you change a pattern's finished size, keep its stitch multiple, re-run the yarn estimate for the new area, and expect the border yardage to change too. When a pattern gives both a size name and measurements, trust the measurements.",
+        markdown: true
+      },
+      {
+        heading: "Common questions",
+        content: "### What is the standard size of a crochet blanket?\n\nThere is no single standard. The most common adult size is the throw at 50 x 60 inches, and the most common baby size is 36 x 36 to 40 x 40 inches. Bed sizes run twin 66 x 90, queen 90 x 100, and king 108 x 100 inches.\n\n### How big should a crochet baby blanket be?\n\nReceiving blankets run about 40 x 40 inches and crib blankets about 36 x 52 inches. Pick receiving for swaddling and everyday use, crib size when you want it to drape over a crib mattress for supervised use and decoration.\n\n### What size is a crochet throw blanket?\n\nA standard throw is 50 x 60 inches (127 x 152 cm). Oversized throws run 60 x 72 inches for sharing. Enter either size in the [blanket calculator](/blanket-calculator) with your swatch to get its yarn amount.\n\n### How do I work out a blanket size for my own bed?\n\nMeasure the mattress, choose a drop, then add twice the drop to the width and once to the length. A twin mattress (38 x 75) with a 14-inch drop gives 66 x 89 inches, charted as 66 x 90.\n\n### Does blanket size tell me how much yarn I need?\n\nNo. Size gives area only; yarn use per area depends on your stitch, yarn, and tension. Measure a swatch and scale by area, as in the worked example above, or use the [yarn calculator](/yarn-calculator) with your own measurements.\n\n### Why do crochet blanket size charts disagree?\n\nCharts round differently, assume different drops over the mattress, and some include borders while others do not. A few inches of disagreement is normal; measure the bed or person when the fit really matters.",
+        markdown: true
+      }
+    ],
+    editorialNote: "AI-assisted explanation prepared for FiberTools. Sizes are widely published conventions and mattress dimensions; the worked example uses stated hypothetical inputs and was checked mathematically. No physical project was measured. Published by FiberTools.",
+    sources: [
+      {
+        title: "BuildCrochet: Crochet blanket size chart (competitor coverage reference)",
+        url: "https://buildcrochet.com/crochet-blanket-size-chart/"
+      },
+      {
+        title: "Craft Yarn Council: Standard Yarn Weight System (gauge guidelines referenced)",
+        url: "https://www.craftyarncouncil.com/standards/yarn-weight-system"
+      },
+      {
+        title: "FiberTools: Blanket calculator inputs and model",
+        url: "https://fibertools.app/blanket-calculator"
+      }
+    ]
+  },
+  {
+    slug: "temperature-blanket-planner",
+    title: "Temperature Blanket Planner: Bands, Rows and Yarn, Worked Out",
+    description: "Plan a temperature blanket before you buy yarn: set temperature bands, work out the finished length from your row gauge, and estimate yarn per color with a fully worked example.",
+    toolSlug: "yarn-calculator",
+    date: "2026-12-05",
+    keywords: ["temperature blanket planner", "temperature blanket", "temperature blanket colors", "temperature blanket yarn", "how to plan a temperature blanket"],
+    sections: [
+      {
+        heading: "The fast answer: how a temperature blanket is planned",
+        content: "A temperature blanket records one row (or one square) per day for a year, with the color set by that day's temperature. Planning takes four decisions: which temperature reading (daily high is most common), how many colors and where their bands break, what your row gauge makes 365 rows measure, and how much yarn each color needs. Work those four out before buying, using the method and worked example below, and total your yarn in the [yarn calculator](/yarn-calculator).",
+        markdown: true
+      },
+      {
+        heading: "What a temperature blanket is, and what it is not",
+        content: "A temperature blanket is a year-long data project in yarn: 365 rows (366 in a leap year), each colored by a temperature rule you fix in advance. It is not a pattern with a set size or yarn list, because your climate, stitch, and gauge set all three. It is also not a race: many makers fall behind and catch up in batches, which changes nothing about the finished blanket as long as the temperature record is kept.",
+        markdown: true
+      },
+      {
+        heading: "Step 1: set your temperature bands",
+        content: "Method:\n\n- **Pick the reading:** daily high, low, or average. Use the same one all year.\n- **Pick your range:** the coldest and hottest values you realistically expect where you live, from past years, not all-time records. A range stretched to records wastes colors on days that never come.\n- **Divide into bands:** (hottest - coldest) / number of colors, rounded to a whole degree. Make the first and last bands open-ended so a record day still has a color.\n\nWorked example with stated inputs. Expected daily highs run 28 to 97 degrees F, a span of 69 degrees. With 10 colors: 69 / 10 = 6.9, rounded to 7-degree bands.\n\n| Color | Band (daily high, F) |\n| --- | --- |\n| 1 | 34 and below |\n| 2 | 35 to 41 |\n| 3 | 42 to 48 |\n| 4 | 49 to 55 |\n| 5 | 56 to 62 |\n| 6 | 63 to 69 |\n| 7 | 70 to 76 |\n| 8 | 77 to 83 |\n| 9 | 84 to 90 |\n| 10 | 91 and above |\n\nFewer colors (6 to 8) give wider, calmer stripes and a shorter shopping list; more colors (12 or more) show small weather changes but multiply dye-lot and leftover problems. Ten is a common middle choice, not a rule.",
+        markdown: true
+      },
+      {
+        heading: "Step 2: work out the finished length before you start",
+        content: "With one row per day, row height sets the length: length = 365 x (1 / rows per inch). This is the step most first-time makers skip, and it is why so many temperature blankets end up far longer than planned.\n\n| Your row gauge | Height of one row | 365 rows measure | Lands near |\n| --- | --- | --- | --- |\n| 16 rows per 4 in | 0.25 in | 91.3 in | Longer than a twin bed |\n| 20 rows per 4 in | 0.20 in | 73.0 in | A long throw |\n| 24 rows per 4 in | 0.167 in | 60.8 in | A standard throw length |\n\nWorked backwards from a target: for a 62-inch blanket, each row must average 62 / 365 = 0.17 inches, which is about 24 rows per 4 inches. If your stitch and yarn give a taller row, plan on it honestly: use a shorter stitch, work one row per two days for a half-year blanket, or accept and enjoy the long blanket. Check your real row gauge with the [gauge calculator](/gauge-calculator) from a swatch in the actual stitch, because label gauge is a starting reference, not your tension.",
+        markdown: true
+      },
+      {
+        heading: "Step 3: estimate yarn per color",
+        content: "Method:\n\n- **Measure one row:** work a full-width test row in your stitch, unravel it, and measure the yarn it used. That is your yards per row.\n- **Total yarn:** yards per row x 365.\n- **Per color:** rows in that color x yards per row. Before the year starts you cannot know the real counts, so use last year's weather record for your area if you can, and an even split only as a first estimate.\n\nWorked example with stated, hypothetical inputs. A test row uses 8 yards. Total for the year: 365 x 8 = 2,920 yards. An even split across 10 colors is 292 yards per color, which is 2 skeins of 220 yards each as a starting buy per color. Treat that as a floor, not a plan: in most climates the middle bands collect far more days than the extremes, so the middle colors run out first. Buy the middle bands deeper, keep receipts, and check the seller's return policy before assuming extra skeins can go back. Total and re-total your numbers in the [yarn calculator](/yarn-calculator) whenever your test row or skein choice changes, and use the [stash estimator](/stash-estimator) to check yarn you already own against a band before buying more.",
+        markdown: true
+      },
+      {
+        heading: "Rows or squares: how to choose",
+        content: "- **One row per day:** best for a classic striped blanket and the simplest tracking. Not for you if your row gauge makes 365 rows an unusable length and you will not adjust the stitch.\n- **One square per day:** best when you want a grid (7 squares across gives one week per line: 52 lines cover 364 days, plus one square, with a few filler squares to complete the last line). Not for you if you dislike joining and weaving in ends 365 times.\n- **One row per week, using the week's average or extremes:** best for a shorter project or a first attempt. Not a lesser blanket; it is a different sampling rate, and it still reads as a year of weather.",
+        markdown: true
+      },
+      {
+        heading: "But what about falling behind, or a day with no data?",
+        content: "Falling behind is the normal case, not a failure: keep a dated list of daily temperatures (a notes app or a paper log by the project bag) and work the missed rows in order when you return. For a missed reading, use the same weather source as your other days, because mixing sources mid-year can shift a day across a band edge. If a whole month is missing, a historical weather archive for your location is a legitimate catch-up source; the blanket records the weather, not your attendance.",
+        markdown: true
+      },
+      {
+        heading: "Common questions",
+        content: "### How many colors does a temperature blanket need?\n\nMost use 8 to 12. Fewer colors mean wider temperature bands and a calmer stripe pattern; more colors show finer changes but need more skeins and leave more leftovers. Ten colors over a 69-degree range gives 7-degree bands, as in the worked example.\n\n### How long will a 365-row blanket be?\n\nIt depends only on your row height: at 20 rows per 4 inches, 365 rows measure about 73 inches; at 24 rows per 4 inches, about 61 inches. Measure your row gauge and multiply before you commit to a stitch.\n\n### How much yarn does a temperature blanket take?\n\nMeasure one full row's yarn and multiply by 365. In the worked example, 8 yards per row gives 2,920 yards for the year. Your row width and stitch will give a different per-row figure, so measure your own test row.\n\n### Should I use the daily high, low, or average temperature?\n\nAny of them, consistently. The daily high is the most common choice and gives the widest color spread in most climates. Switching readings mid-year breaks the record, so pick one and keep it.\n\n### Can I start a temperature blanket mid-year?\n\nYes. Start on any date that matters to you, a birthday, a school year, a first year in a new home, and run 365 days from there, or backfill earlier days from a weather archive. The format cares about a full year of days, not about January 1.",
+        markdown: true
+      }
+    ],
+    editorialNote: "AI-assisted explanation prepared for FiberTools. The worked examples use stated hypothetical inputs (a 28 to 97 degree range, an 8-yard test row) and were checked mathematically; no physical blanket was made or measured. Published by FiberTools.",
+    sources: [
+      {
+        title: "Craft Yarn Council: Reading instructions and gauge",
+        url: "https://media.craftyarncouncil.com/read_instructions.html"
+      },
+      {
+        title: "FiberTools: Yarn calculator inputs and model",
+        url: "https://fibertools.app/yarn-calculator"
+      },
+      {
+        title: "FiberTools: Gauge calculator",
+        url: "https://fibertools.app/gauge-calculator"
+      }
+    ]
+  },
+  {
+    slug: "yarn-substitution-calculator",
+    title: "Yarn Substitution Calculator: Match Length, Weight and Gauge",
+    description: "Substitute yarn in any pattern with the calculator method: convert the pattern to total length, check thickness with yards per gram and WPI, round up, and add a margin. Fully worked example included.",
+    toolSlug: "yarn-calculator",
+    date: "2026-12-05",
+    keywords: ["yarn substitution calculator", "how to substitute yarn", "yarn substitution", "substitute yarn in a pattern", "how many balls of substitute yarn"],
+    sections: [
+      {
+        heading: "The fast answer: substitution is a length calculation",
+        content: "To substitute yarn: multiply the skeins the pattern calls for by the length in one skein to get the total length. Divide that total by the length in one skein of your substitute and round up to whole skeins. Then check the two yarns are actually the same thickness (yards per gram and wraps per inch) and the same Craft Yarn Council weight category, and swatch before you buy the full amount. Run your own numbers in the [yarn calculator](/yarn-calculator) as you go.",
+        markdown: true
+      },
+      {
+        heading: "What yarn substitution is, and what it is not",
+        content: "Yarn substitution is replacing the yarn a pattern names with a different yarn while keeping the finished size and fabric character. It is not matching ball counts or grams: balls are whatever size a mill decided to wind, and two 100-gram balls can differ by a third or more in length. Length is the unit a project is actually made from, so length is what transfers between yarns. Thickness and fiber are separate checks on top of the length math, and no calculation replaces a swatch.",
+        markdown: true
+      },
+      {
+        heading: "The method, step by step",
+        content: "- **Total length needed:** pattern skeins x length per skein, from the pattern's materials list or the original yarn's label.\n- **Substitute skeins:** total length / length per substitute skein, rounded UP to the next whole skein. You cannot buy part of a skein, and rounding down is how projects end up one sleeve short.\n- **Margin:** add about 10 percent before dividing if you will swatch from the project yarn, lengthen anything, or cannot easily buy more of the same dye lot later.\n- **Thickness check:** compute yards per gram for both yarns (length per skein / grams per skein). Close figures suggest close thickness; a gap of more than about 10 percent means the substitute will work up noticeably denser or looser.\n- **Category check:** both yarns should sit in the same Craft Yarn Council weight category (0 Lace through 7 Jumbo). Check yours on the [yarn weight chart](/yarn-weight-chart).\n- **WPI check:** wrap each yarn snugly around a ruler for one inch and count wraps; matching wraps per inch supports the thickness match. The [WPI calculator](/wpi-calculator) walks through it.",
+        markdown: true
+      },
+      {
+        heading: "A fully worked example",
+        content: "Stated inputs, from two hypothetical labels. Pattern: a sweater calling for 7 skeins of a worsted yarn, 210 yards per 100-gram skein. Substitute: another worsted at 190 yards per 100-gram skein.\n\n| Step | Calculation | Result |\n| --- | --- | --- |\n| Total length needed | 7 x 210 yards | 1,470 yards |\n| Substitute skeins, exact | 1,470 / 190 | 7.74 skeins |\n| Rounded up | next whole skein | 8 skeins |\n| With a 10% margin | 1,470 x 1.10 = 1,617; 1,617 / 190 = 8.51 | 9 skeins |\n| Original yards per gram | 210 / 100 | 2.10 yd/g |\n| Substitute yards per gram | 190 / 100 | 1.90 yd/g |\n| Thickness gap | (2.10 - 1.90) / 2.10 | about 9.5% fewer yards per gram |\n\nReading the result: buy 9 skeins with the margin, or 8 without it and accept the risk. The substitute runs about 9.5 percent shorter per gram, so it is slightly thicker; expect a marginally denser fabric and confirm with a swatch against the pattern gauge before committing. If the pattern lists only grams, convert first: 600 grams of a yarn sold as 125 meters per 50 grams is 600 / 50 = 12 balls, and 12 x 125 = 1,500 meters of total length to match.",
+        markdown: true
+      },
+      {
+        heading: "Compare the checks before you buy",
+        content: "| Check | What it tells you | Best for | Limit |\n| --- | --- | --- | --- |\n| Total length match | Whether you have enough yarn | Every substitution | Says nothing about fabric |\n| Yards per gram | Relative thickness of the two yarns | Comparing labels quickly | Misleads across very different fibers |\n| CYC weight category | Whether both yarns sit in the same standard class | A first-pass screen | Categories are ranges, not exact matches |\n| Wraps per inch | Measured thickness of the actual strands | Yarns with missing or vague labels | Depends on wrapping tension |\n| Gauge swatch | Whether YOUR fabric matches the pattern | The final word before a big buy | Costs time and a little yarn |\n\nUse the first four to shortlist, and the swatch to decide. Substituting across categories, say a DK for a worsted, is not a length problem at all: the fabric's stitch counts and measurements change, and the pattern needs resizing, not just re-counting.",
+        markdown: true
+      },
+      {
+        heading: "Fiber: the check the numbers cannot do",
+        content: "Two yarns can match on length, yards per gram, category, and WPI, and still make different fabric. Wool blooms and grips; cotton is heavier, less elastic, and shows every stitch; acrylic varies widely by brand; plant and animal fibers differ in drape and memory. The objection this answers is \"but the numbers all matched\": numbers settle quantity and approximate thickness, and fiber settles hand, drape, and how the piece ages. For a garment, match fiber family as well as figures, or swatch generously and wash the swatch the way the finished piece will be washed. Care instructions are part of the substitution too: check the substitute's label against how the finished item needs to be cleaned.",
+        markdown: true
+      },
+      {
+        heading: "How to choose a substitute",
+        content: "- **Same category, same fiber family, close yards per gram:** the low-risk swap. Best for garments and anything fitted.\n- **Same category, different fiber:** workable for blankets, scarves, and amigurumi, where drape differences matter less. Not for a fitted sweater without a washed swatch.\n- **From your stash:** run the [stash estimator](/stash-estimator) on what you own first; a stash yarn that passes all four checks is the cheapest substitute there is.\n- **When in doubt, buy one skein:** work and wash the swatch before buying the project amount. One skein is a cheap experiment; a full sweater quantity is not.",
+        markdown: true
+      },
+      {
+        heading: "Common questions",
+        content: "### How do I work out how much of a different yarn to buy?\n\nConvert the pattern to total length first: skeins x length per skein. Divide by your substitute's length per skein and round up. Seven skeins of 210 yards is 1,470 yards; in a 190-yard substitute that is 8 skeins, or 9 with a 10 percent margin.\n\n### Can I substitute yarn by weight or grams instead of length?\n\nNot safely. Equal grams do not mean equal length, because fibers and spins differ in density. Grams are only useful as a route to length: divide total grams by grams per skein to get a skein count, then multiply by that skein's length.\n\n### How do I know if two yarns are the same thickness?\n\nCompare yards per gram, check both sit in the same Craft Yarn Council category on the [yarn weight chart](/yarn-weight-chart), and confirm with wraps per inch. Then swatch: your tension on the actual yarn outranks every label figure.\n\n### Can I substitute a different yarn weight category?\n\nNot by calculation alone. A different category changes stitch gauge, so finished measurements change with it. Treat that as resizing the pattern: new gauge math, new stitch counts, and a full swatch, not a skein swap.\n\n### How much extra substitute yarn should I buy?\n\nAbout 10 percent above the pattern's total length is a common planning margin, and it covers swatching and small changes. If the yarn is a limited dye lot or a clearance line you cannot re-order, one full extra skein is the safer version of the same idea.",
+        markdown: true
+      }
+    ],
+    editorialNote: "AI-assisted explanation prepared for FiberTools. The worked example uses stated hypothetical label values and was checked mathematically; no yarn product was tested. Published by FiberTools.",
+    sources: [
+      {
+        title: "Craft Yarn Council: Standard Yarn Weight System",
+        url: "https://www.craftyarncouncil.com/standards/yarn-weight-system"
+      },
+      {
+        title: "FiberTools: Yarn calculator inputs and model",
+        url: "https://fibertools.app/yarn-calculator"
+      },
+      {
+        title: "FiberTools: Yarn weight chart (CYC categories)",
+        url: "https://fibertools.app/yarn-weight-chart"
+      }
+    ]
+  },
 ];
 
 export function getGuideByToolSlug(toolSlug: string): Guide | undefined {
