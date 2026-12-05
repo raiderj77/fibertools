@@ -1,4 +1,5 @@
 import { detectGPCClient } from "@/lib/gpc";
+import { sendAnalyticsEvent } from "@/lib/analytics-sender.mjs";
 
 export type FixedAnalyticsEvent =
   | "planning_pack_page_view"
@@ -50,10 +51,9 @@ export function trackFixedEvent(
   event: FixedAnalyticsEvent,
   payload: Readonly<{ slug: FixedAnalyticsSlug }>,
 ): boolean {
-  if (typeof window === "undefined" || typeof window.gtag !== "function") return false;
+  if (typeof window === "undefined") return false;
   if (Object.keys(payload).length !== 1 || !ALLOWED_EVENT_SLUGS[event]?.includes(payload.slug)) return false;
   if (!hasCurrentAnalyticsConsent()) return false;
 
-  window.gtag("event", event, { content_slug: payload.slug });
-  return true;
+  return sendAnalyticsEvent(event, { content_slug: payload.slug });
 }

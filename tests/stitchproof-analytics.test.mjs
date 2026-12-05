@@ -48,7 +48,7 @@ function record({
     properties,
     storage: consentStorage(analytics),
     gpcActive,
-    getGtag: () => (...args) => calls.push(args),
+    getTracker: () => (eventName, eventProperties) => calls.push([eventName, eventProperties]),
   });
 }
 
@@ -62,11 +62,10 @@ test("every requested event can send only after an explicit analytics grant", ()
     assert.equal(record({ event, calls }), true, event);
   }
   assert.deepEqual(
-    calls.map((call) => call[1]),
+    calls.map((call) => call[0]),
     REQUESTED_EVENTS,
   );
-  assert.ok(calls.every((call) => call[0] === "event"));
-  assert.ok(calls.every((call) => call[2].feature_slug === "stitchproof-designer-report"));
+  assert.ok(calls.every((call) => call[1].feature_slug === "stitchproof-designer-report"));
 });
 
 test("denied, missing, malformed, or GPC-overridden consent prevents sends", () => {
@@ -85,14 +84,14 @@ test("denied, missing, malformed, or GPC-overridden consent prevents sends", () 
     properties: {},
     storage: { getItem: () => "not-json" },
     gpcActive: false,
-    getGtag: () => () => assert.fail("gtag must not be called"),
+    getTracker: () => () => assert.fail("tracker must not be called"),
   }), false);
   assert.equal(recordStitchProofEvent({
     event: "designer_mode_opened",
     properties: {},
     storage: { getItem: () => null },
     gpcActive: false,
-    getGtag: () => () => assert.fail("gtag must not be called"),
+    getTracker: () => () => assert.fail("tracker must not be called"),
   }), false);
 });
 
@@ -103,7 +102,7 @@ test("browser analytics fail closed when storage access throws", () => {
       throw new DOMException("Blocked", "SecurityError");
     },
     getGpcActive: () => false,
-    getGtag: () => () => assert.fail("gtag must not be called"),
+    getTracker: () => () => assert.fail("tracker must not be called"),
   }), false);
 });
 
@@ -199,7 +198,6 @@ test("sends only reconstructed safe fields rather than spreading caller data", (
     calls,
   }), true);
   assert.deepEqual(calls, [[
-    "event",
     "unsupported_result_shown",
     {
       feature_slug: "stitchproof-designer-report",

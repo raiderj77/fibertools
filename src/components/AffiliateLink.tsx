@@ -1,6 +1,7 @@
 "use client";
 
 import type { AnchorHTMLAttributes, ReactNode } from "react";
+import { sendAnalyticsEvent } from "@/lib/analytics-sender.mjs";
 import { hasCurrentAnalyticsConsent } from "@/lib/fixed-analytics";
 
 interface AffiliateLinkProps extends Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href" | "onClick"> {
@@ -22,12 +23,8 @@ export default function AffiliateLink({
   ...props
 }: AffiliateLinkProps) {
   function trackClick() {
-    if (
-      typeof window !== "undefined" &&
-      hasCurrentAnalyticsConsent() &&
-      typeof window.gtag === "function"
-    ) {
-      window.gtag("event", "affiliate_click", {
+    if (typeof window !== "undefined" && hasCurrentAnalyticsConsent()) {
+      sendAnalyticsEvent("affiliate_click", {
         page_path: page,
         placement,
         content_type: contentType,

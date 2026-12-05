@@ -29,7 +29,7 @@ export default function DoNotSellPage() {
         Do Not Sell My Personal Information
       </h1>
       <p className="text-sm text-bark-500 dark:text-cream-400 mb-8">
-        Last updated: December 2, 2026
+        Last updated: December 5, 2026
       </p>
 
       <div className="prose prose-bark dark:prose-invert max-w-none space-y-6 text-bark-700 dark:text-cream-300">
@@ -54,10 +54,6 @@ export default function DoNotSellPage() {
             browser. The only data we collect is:
           </p>
           <ul className="list-disc pl-6 space-y-1">
-            <li>
-              Anonymous analytics data via Google Analytics 4 (page views,
-              session duration, general location)
-            </li>
             <li>
               Anonymous analytics data via Umami, a usage counter we host
               ourselves (page views and general region; it sets no cookies,

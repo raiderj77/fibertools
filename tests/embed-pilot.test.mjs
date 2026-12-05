@@ -102,7 +102,7 @@ test("uses only consented, GPC-safe, allowlisted fixed analytics payloads", () =
   assert.match(analytics, /if \(detectGPCClient\(\)\) return false/);
   assert.match(analytics, /analytics === "granted"/);
   assert.match(analytics, /Object\.keys\(payload\)\.length !== 1/);
-  assert.match(analytics, /window\.gtag\("event", event, \{ content_slug: payload\.slug \}\)/);
+  assert.match(analytics, /sendAnalyticsEvent\(event, \{ content_slug: payload\.slug \}\)/);
   assert.doesNotMatch(analytics, /page_path|page_location|document\.referrer|searchParams|free.form/i);
 
   const cards = read("src/components/EmbedCodeCard.tsx");

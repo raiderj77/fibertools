@@ -23,7 +23,7 @@ const consentControls = read("src/components/CookieConsent.tsx");
 assert.match(
   consentControls,
   /consent\?\.analytics === "granted"/,
-  "Google Analytics must require a stored or explicit grant",
+  "Analytics services must require a stored or explicit grant",
 );
 assert.match(
   consentControls,

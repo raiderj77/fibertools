@@ -1,4 +1,5 @@
 import { detectGPCClient } from "@/lib/gpc";
+import { sendAnalyticsEvent } from "@/lib/analytics-sender.mjs";
 
 export type DesignerPreflightEvent =
   | "designer_preflight_page_viewed"
@@ -19,7 +20,6 @@ function analyticsAllowed(): boolean {
 }
 
 export function trackDesignerPreflightEvent(event: DesignerPreflightEvent): boolean {
-  if (typeof window === "undefined" || !analyticsAllowed() || typeof window.gtag !== "function") return false;
-  window.gtag("event", event, { service_slug: "designer-pattern-preflight" });
-  return true;
+  if (typeof window === "undefined" || !analyticsAllowed()) return false;
+  return sendAnalyticsEvent(event, { service_slug: "designer-pattern-preflight" });
 }

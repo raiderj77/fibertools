@@ -39,7 +39,7 @@ function validDelegatedTrackingSource() {
       if (destination.protocol !== "https:") return;
       if (destination.hostname !== "www.amazon.com") return;
       if (destination.searchParams.get("tag") !== AMAZON_ASSOCIATE_TAG) return;
-      window.gtag("event", "affiliate_click", {
+      sendAnalyticsEvent("affiliate_click", {
         page_path: window.location.pathname,
         placement: "editorial-product-link",
         content_type: "article",

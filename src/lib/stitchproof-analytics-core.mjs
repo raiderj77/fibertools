@@ -99,7 +99,7 @@ export function recordStitchProofEvent({
   properties = {},
   storage,
   gpcActive,
-  getGtag,
+  getTracker,
 }) {
   if (!EVENT_SET.has(event)) return false;
 
@@ -108,16 +108,16 @@ export function recordStitchProofEvent({
     return false;
   }
 
-  let gtag;
+  let tracker;
   try {
-    gtag = getGtag();
+    tracker = getTracker();
   } catch {
     return false;
   }
-  if (typeof gtag !== "function") return false;
+  if (typeof tracker !== "function") return false;
 
   try {
-    gtag("event", event, {
+    tracker(event, {
       feature_slug: "stitchproof-designer-report",
       ...safeProperties,
     });
@@ -132,7 +132,7 @@ export function recordStitchProofBrowserEvent({
   properties = {},
   getStorage,
   getGpcActive,
-  getGtag,
+  getTracker,
 }) {
   let storage;
   let gpcActive;
@@ -142,5 +142,5 @@ export function recordStitchProofBrowserEvent({
   } catch {
     return false;
   }
-  return recordStitchProofEvent({ event, properties, storage, gpcActive, getGtag });
+  return recordStitchProofEvent({ event, properties, storage, gpcActive, getTracker });
 }

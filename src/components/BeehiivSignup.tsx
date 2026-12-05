@@ -3,6 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { subscribeToNewsletter } from "@/app/actions/subscribe";
 import { detectGPCClient } from "@/lib/gpc";
+import { getAnalyticsTracker } from "@/lib/analytics-sender.mjs";
 import { recordNewsletterSignupSuccess } from "@/lib/newsletter-analytics.mjs";
 
 type SignupSource = "home_survival_kit" | "newsletter_page";
@@ -12,7 +13,7 @@ function recordSignupSuccess(source: SignupSource) {
     source,
     storage: window.localStorage,
     gpcActive: detectGPCClient(),
-    getGtag: () => window.gtag,
+    getTracker: getAnalyticsTracker,
   });
 }
 

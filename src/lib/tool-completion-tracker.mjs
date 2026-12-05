@@ -30,7 +30,7 @@ export function createToolCompletionTracker({
   toolSlug,
   storage,
   getGpcActive,
-  getGtag,
+  getTracker,
   addEventListener,
   removeEventListener,
   setIntervalFn,
@@ -61,10 +61,10 @@ export function createToolCompletionTracker({
 
   const sendIfAllowed = () => {
     if (disposed || sent || !hasCurrentAnalyticsPermission()) return false;
-    const gtag = getGtag();
-    if (typeof gtag !== "function") return false;
+    const tracker = getTracker();
+    if (typeof tracker !== "function") return false;
 
-    gtag("event", "tool_completion", {
+    tracker("tool_completion", {
       tool_slug: toolSlug,
     });
     sent = true;

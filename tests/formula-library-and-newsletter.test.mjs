@@ -52,7 +52,7 @@ test("newsletter has a shareable promise, immediate download, and privacy-safe m
   assert.match(signup, /recordNewsletterSignupSuccess/);
   assert.match(analytics, /newsletter_signup_success/);
   assert.match(analytics, /signup_source: source/);
-  assert.doesNotMatch(`${signup}\n${analytics}`, /gtag[^\n]+email|email[^\n]+gtag/);
+  assert.doesNotMatch(analytics, /email/);
   assert.match(sitemap, /\/newsletter/);
   assert.match(footer, /\/newsletter/);
 });
@@ -67,14 +67,14 @@ function consentStorage(status) {
 
 test("newsletter success measurement requires current consent and honors GPC", () => {
   const calls = [];
-  const getGtag = () => (...args) => calls.push(args);
+  const getTracker = () => (event, properties) => calls.push([event, properties]);
 
   assert.equal(
     recordNewsletterSignupSuccess({
       source: "newsletter_page",
       storage: consentStorage("denied"),
       gpcActive: false,
-      getGtag,
+      getTracker,
     }),
     false,
   );
@@ -83,7 +83,7 @@ test("newsletter success measurement requires current consent and honors GPC", (
       source: "newsletter_page",
       storage: consentStorage("granted"),
       gpcActive: true,
-      getGtag,
+      getTracker,
     }),
     false,
   );
@@ -94,12 +94,12 @@ test("newsletter success measurement requires current consent and honors GPC", (
       source: "newsletter_page",
       storage: consentStorage("granted"),
       gpcActive: false,
-      getGtag,
+      getTracker,
     }),
     true,
   );
   assert.deepEqual(calls, [
-    ["event", "newsletter_signup_success", { signup_source: "newsletter_page" }],
+    ["newsletter_signup_success", { signup_source: "newsletter_page" }],
   ]);
 });
 

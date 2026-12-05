@@ -29,7 +29,7 @@ export default function CookiePolicyPage() {
         Cookie Policy
       </h1>
       <p className="text-sm text-bark-500 dark:text-cream-400 mb-8">
-        Last updated: December 2, 2026
+        Last updated: December 5, 2026
         <br />Analytics consent clarification: October 13, 2026
       </p>
 
@@ -62,26 +62,6 @@ export default function CookiePolicyPage() {
               </thead>
               <tbody className="divide-y divide-bark-100 dark:divide-bark-700">
                 <tr>
-                  <td className="py-2 pr-4">_ga, _ga_*</td>
-                  <td className="py-2 pr-4">Google Analytics</td>
-                  <td className="py-2 pr-4">
-                    Distinguish unique users, track page views and sessions
-                  </td>
-                  <td className="py-2">2 years</td>
-                </tr>
-                <tr>
-                  <td className="py-2 pr-4">_gid</td>
-                  <td className="py-2 pr-4">Google Analytics</td>
-                  <td className="py-2 pr-4">Distinguish users</td>
-                  <td className="py-2">24 hours</td>
-                </tr>
-                <tr>
-                  <td className="py-2 pr-4">_gat</td>
-                  <td className="py-2 pr-4">Google Analytics</td>
-                  <td className="py-2 pr-4">Throttle request rate</td>
-                  <td className="py-2">1 minute</td>
-                </tr>
-                <tr>
                   <td className="py-2 pr-4">Various</td>
                   <td className="py-2 pr-4">Google AdSense (not currently enabled)</td>
                   <td className="py-2 pr-4">
@@ -108,11 +88,10 @@ export default function CookiePolicyPage() {
             Analytics Without Cookies (Umami)
           </h2>
           <p>
-            With your permission, FiberTools also runs Umami, an open-source
+            With your permission, FiberTools runs Umami, an open-source
             usage counter that we host ourselves on our own server. Umami sets
             no cookies and uses no local storage, so it does not appear in the
-            table above. It loads only after you allow analytics, under the
-            same choice that controls Google Analytics. For each visit it
+            table above. It loads only after you allow analytics. For each visit it
             records the page viewed, the referring page, the browser and
             device type, language, screen size, and the approximate country or
             region derived from your IP address; the IP address itself is not
@@ -162,11 +141,10 @@ export default function CookiePolicyPage() {
             opt-out. It is not used for advertising or cross-site tracking.
           </p>
           <p>
-            <strong>Non-essential (analytics &amp; advertising):</strong> Google
-            Analytics cookies are non-essential, and the self-hosted Umami
-            counter described above (which sets no cookies) runs only under the
-            same analytics choice. If enabled after approval, AdSense cookies
-            are non-essential too.
+            <strong>Non-essential (analytics &amp; advertising):</strong> The
+            self-hosted Umami counter described above sets no cookies and runs
+            only under the analytics choice. If enabled after approval, AdSense
+            cookies are non-essential.
             The analytics choice does not authorize advertising. Ads remain off. Older
             advertising grants from this banner are reset to denied without changing a valid
             analytics choice; any future advertising requires a separate consent process.
@@ -177,27 +155,25 @@ export default function CookiePolicyPage() {
 
         <section>
           <h2 className="text-xl font-semibold text-bark-800 dark:text-cream-100">
-            Google Consent Mode v2
+            How Consent Works on FiberTools
           </h2>
           <p>
-            We use a prior-consent setup with Google Consent Mode v2, which means:
+            We use a prior-consent setup, which means:
           </p>
           <ul className="list-disc pl-6 space-y-1">
             <li>
-              Before you consent, FiberTools does not download Google Analytics or
-              advertising scripts
+              Before you consent, FiberTools does not load the Umami analytics
+              script or any advertising scripts
             </li>
             <li>
-              After you allow analytics, analytics can run, but advertising storage,
-              ad user data and ad personalization remain denied
+              After you allow analytics, the Umami counter can run. The analytics
+              choice never authorizes advertising, so ads remain off
             </li>
             <li>
-              If you decline, the scripts are not loaded and no Google tracking
-              cookies are set by FiberTools
+              If you decline, the analytics script is not loaded
             </li>
             <li>
-              Umami follows the same rule: it does not load before you consent,
-              and it never sets cookies
+              Umami never sets cookies, before or after consent
             </li>
           </ul>
         </section>
@@ -221,17 +197,6 @@ export default function CookiePolicyPage() {
               <strong>StitchProof projects:</strong> Use the in-tool delete control
               for a saved project, or clear FiberTools site data in your browser.
               Export a JSON backup first if you want a portable copy
-            </li>
-            <li>
-              <strong>Google opt-out:</strong> Visit{" "}
-              <a
-                href="https://tools.google.com/dlpage/gaoptout"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sage-600 dark:text-sage-400 underline"
-              >
-                Google Analytics Opt-out Browser Add-on
-              </a>
             </li>
             <li>
               <strong>Ad personalization:</strong> Visit{" "}

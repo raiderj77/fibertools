@@ -1,4 +1,5 @@
 import { detectGPCClient } from "@/lib/gpc";
+import { getAnalyticsTracker } from "@/lib/analytics-sender.mjs";
 import {
   getUnsupportedRoundScope as getUnsupportedRoundScopeCore,
   recordStitchProofBrowserEvent,
@@ -82,6 +83,6 @@ export function trackStitchProofEvent(
     properties: normalizedProperties,
     getStorage: () => window.localStorage,
     getGpcActive: () => detectGPCClient(),
-    getGtag: () => window.gtag,
+    getTracker: getAnalyticsTracker,
   });
 }

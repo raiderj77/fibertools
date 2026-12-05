@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
         Privacy Policy
       </h1>
       <p className="text-sm text-bark-500 dark:text-cream-400 mb-8">
-        Last updated: December 2, 2026
+        Last updated: December 5, 2026
         <br />Analytics consent clarification: October 13, 2026
       </p>
 
@@ -66,16 +66,9 @@ export default function PrivacyPolicyPage() {
             Preflight are separate services and use only the information described below. Here is what we collect:
           </p>
           <p>
-            <strong>Analytics (Google Analytics 4):</strong> We use GA4 to
-            understand how people use the site, which pages are visited, how
-            long sessions last, and general geographic region. GA4 uses
-            first-party cookies. We have IP anonymization enabled. No personally
-            identifiable information is collected through analytics.
-          </p>
-          <p>
-            <strong>Analytics (Umami):</strong> We also use Umami, an
+            <strong>Analytics (Umami):</strong> We use Umami, an
             open-source usage counter that we host ourselves on our own
-            server. Like Google Analytics on this site, Umami loads only
+            server. Umami is the only analytics service on this site, and it loads only
             after you choose to allow analytics. Umami does not use cookies
             or local storage. For each visit it records the page viewed, the
             referring page, the browser and device type, language, screen
@@ -103,7 +96,7 @@ export default function PrivacyPolicyPage() {
           </p>
           <p>
             <strong>Affiliate click measurement:</strong> When you follow an Amazon product link,
-            we may send Google Analytics an event containing the page, link placement, content type,
+            we may send our Umami counter an event containing the page, link placement, content type,
             merchant, and general product category. The event does not contain calculator inputs or
             an email address. Amazon receives the normal information involved in visiting its site and
             handles that information under its own privacy notice.
@@ -200,8 +193,7 @@ export default function PrivacyPolicyPage() {
             Cookies and Tracking Technologies
           </h2>
           <p>
-            Analytics is optional. FiberTools does not download the Google
-              Analytics script or load Umami until you choose to allow analytics. This choice does
+            Analytics is optional. FiberTools does not load Umami until you choose to allow analytics. This choice does
               not authorize advertising. Ads remain off, and previously saved advertising
               grants from this banner are reset to denied while preserving your analytics
               choice. Any future advertising requires a separate consent process. For full details, see
@@ -300,18 +292,6 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>We use the following third-party services:</p>
           <ul className="list-disc pl-6 space-y-1">
-            <li>
-              <strong>Google Analytics 4</strong>, website analytics (
-              <a
-                href="https://policies.google.com/privacy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sage-600 dark:text-sage-400 underline"
-              >
-                Google Privacy Policy
-              </a>
-              )
-            </li>
             <li>
               <strong>Umami</strong>, website analytics software we host
               ourselves on our own server, so no third party receives this
@@ -417,8 +397,7 @@ export default function PrivacyPolicyPage() {
             Data Retention and Storage
           </h2>
           <p>
-            Analytics data is retained according to Google Analytics settings
-            (14 months). Umami usage data is stored on the server we host it
+            Umami usage data is stored on the server we host it
             on. FiberTools does not maintain a customer-account database.
             Beehiiv stores information submitted through the optional newsletter
             form as described above. For Designer Pattern Preflight, the owner manually
