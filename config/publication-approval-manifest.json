@@ -226,6 +226,36 @@
       "approvalReference": "Owner decisions: 2026-11-21 freeze lift with open-ended approvals (no renewal dates), and 2026-11-22 main-chat instruction: \"also write articles so we can get SEO and AEO going for all of our sites\".",
       "reviewOrExpirationDate": null,
       "indexingApproved": true
+    },
+    {
+      "route": "/guides/crochet-blanket-sizes",
+      "contentType": "GUIDE",
+      "title": "Crochet Blanket Sizes: The Complete Chart in Inches and Centimeters",
+      "ownerApprovalDate": "2026-12-05",
+      "reason": "Owner-approved exception to the publication freeze for one new guide under the long-tail article program. Keyword data: DataForSEO pull 2026-12-05 recorded in the keyword map. No calculator, price, or analytics changes.",
+      "approvalReference": "Owner instruction 2026-12-05: run the long-tail article program for FiberTools (keyword pass, write and publish 3 articles targeting low-competition long-tail keywords), repeating the FlipMyCase run of 2026-12-04.",
+      "reviewOrExpirationDate": null,
+      "indexingApproved": true
+    },
+    {
+      "route": "/guides/temperature-blanket-planner",
+      "contentType": "GUIDE",
+      "title": "Temperature Blanket Planner: Bands, Rows and Yarn, Worked Out",
+      "ownerApprovalDate": "2026-12-05",
+      "reason": "Owner-approved exception to the publication freeze for one new guide under the long-tail article program. Keyword data: DataForSEO pull 2026-12-05 recorded in the keyword map. No calculator, price, or analytics changes.",
+      "approvalReference": "Owner instruction 2026-12-05: run the long-tail article program for FiberTools (keyword pass, write and publish 3 articles targeting low-competition long-tail keywords), repeating the FlipMyCase run of 2026-12-04.",
+      "reviewOrExpirationDate": null,
+      "indexingApproved": true
+    },
+    {
+      "route": "/guides/yarn-substitution-calculator",
+      "contentType": "GUIDE",
+      "title": "Yarn Substitution Calculator: Match Length, Weight and Gauge",
+      "ownerApprovalDate": "2026-12-05",
+      "reason": "Owner-approved exception to the publication freeze for one new guide under the long-tail article program. Keyword data: DataForSEO pull 2026-12-05 recorded in the keyword map. No calculator, price, or analytics changes.",
+      "approvalReference": "Owner instruction 2026-12-05: run the long-tail article program for FiberTools (keyword pass, write and publish 3 articles targeting low-competition long-tail keywords), repeating the FlipMyCase run of 2026-12-04.",
+      "reviewOrExpirationDate": null,
+      "indexingApproved": true
     }
   ]
 }

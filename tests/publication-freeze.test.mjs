@@ -23,7 +23,7 @@ import {
 
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const NOW = new Date("2026-11-22T12:00:00Z");
+const NOW = new Date("2026-12-05T12:00:00Z");
 
 
 function snapshot(value) {
@@ -42,7 +42,7 @@ test("current publication state passes with its owner-approved exception", () =>
   const violations = analyzePublicationState(
     readPublicationManifest(ROOT),
     collectPublicationState(ROOT),
-    new Date("2026-11-22T12:00:00Z"),
+    new Date("2026-12-05T12:00:00Z"),
   );
   assert.deepEqual(violations, []);
 });
@@ -308,7 +308,7 @@ test("approvals cannot be future-dated, expired, or indexable without approval",
   };
 
   const future = snapshot(baseManifest);
-  future.approvals.push({ ...approval, ownerApprovalDate: "2026-11-23" });
+  future.approvals.push({ ...approval, ownerApprovalDate: "2026-12-06" });
   assert(
     analyzePublicationState(future, state, NOW)
       .some((message) => message.includes("ownerApprovalDate cannot be in the future")),
