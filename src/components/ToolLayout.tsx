@@ -8,6 +8,7 @@ import FAQSection from "./FAQSection";
 import PrintShareButtons from "./PrintShareButtons";
 import { ToolSchema } from "./StructuredData";
 import ToolAffiliateRecommendations from "./ToolAffiliateRecommendations";
+import PlannerResultCta from "./PlannerResultCta";
 import MyCrochetKitCallout from "./MyCrochetKitCallout";
 
 interface ToolLayoutProps {
@@ -148,6 +149,7 @@ export default function ToolLayout({
 
       {/* === TOOL UI === */}
       {focusedCore}
+      <PlannerResultCta slug={slug} />
 
       <MyCrochetKitCallout slug={slug} />
 
