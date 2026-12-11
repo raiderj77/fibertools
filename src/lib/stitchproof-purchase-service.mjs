@@ -237,10 +237,14 @@ async function verifyAccount(configuration, dependencies) {
 }
 
 async function verifySales(configuration, dependencies) {
-  const account = await dependencies.stripe.retrieveAccount(configuration);
+  const [account, schemaVersion, price] = await Promise.all([
+    dependencies.stripe.retrieveAccount(configuration),
+    dependencies.repository.verifySchema(configuration),
+    dependencies.stripe.retrievePrice(configuration),
+  ]);
   return account?.id === STITCHPROOF_STRIPE_ACCOUNT_ID && account.charges_enabled === true
-    && await dependencies.repository.verifySchema(configuration) === configuration.schemaVersion
-    && priceMatches(await dependencies.stripe.retrievePrice(configuration), contractFor(configuration), {
+    && schemaVersion === configuration.schemaVersion
+    && priceMatches(price, contractFor(configuration), {
       sale: true, live: configuration.stripeLivemode,
     });
 }
