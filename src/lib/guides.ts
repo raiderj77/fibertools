@@ -25,7 +25,15 @@ export const guides: Guide[] = [
     sections: [
       {
         heading: "Keep the exact product information",
-        content: "Save the manufacturer, product name, color, dye lot when supplied, fiber composition, and full care instructions. A photograph can preserve the original label. Do not infer fiber composition from an unfamiliar abbreviation or assume that a missing dye-lot number means every ball will match. Ask the maker when an important field is unclear."
+        content: "Save the manufacturer, product name, color, dye lot when supplied, fiber composition, and full care instructions. A photograph can preserve the original label. Do not infer fiber composition from an unfamiliar abbreviation or assume that a missing dye-lot number means every ball will match. Ask the maker when an important field is unclear.",
+        image: {
+          src: "/images/guides/yarn-label-anatomy.svg",
+          preview: "/images/guides/yarn-label-anatomy.svg",
+          alt: "Example label: 100% cotton fiber, category 4 Medium, 100 grams per skein, 200 yards or 183 meters in length, and lay flat to dry.",
+          caption: "Original illustration with fictional values. Follow the complete care instructions on your actual label.",
+          width: 840,
+          height: 560
+        }
       },
       {
         heading: "Distinguish category, mass, and length",
