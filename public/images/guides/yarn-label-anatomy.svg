@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="560" viewBox="0 0 840 560" role="img" aria-labelledby="title description">
+<title id="title">Anatomy of an example yarn label</title>
+<desc id="description">Five labeled rows separate fiber, thickness category, skein mass, yardage, and care. This is a fictional label.</desc>
+<rect width="840" height="560" rx="28" fill="#faf5e8"/>
+<rect x="24" y="24" width="792" height="512" rx="22" fill="#fffdf8" stroke="#dad0b8" stroke-width="2"/>
+<g font-family="system-ui, sans-serif" fill="#262b24">
+<text x="56" y="79" font-size="38" font-weight="750">Read a yarn label</text>
+<text x="58" y="115" fill="#4d5848" font-size="23">Fictional example, not a product or a care guide</text>
+<rect x="54" y="142" width="732" height="59" rx="10" fill="#edf2e5"/>
+<rect x="54" y="268" width="732" height="59" rx="10" fill="#edf2e5"/>
+<rect x="54" y="394" width="732" height="59" rx="10" fill="#edf2e5"/>
+<g font-size="28" font-weight="700" fill="#244433">
+<text x="75" y="180">Fiber</text><text x="75" y="243">Thickness</text><text x="75" y="306">Skein mass</text><text x="75" y="369">Length</text><text x="75" y="432">Care</text>
+</g>
+<g font-size="29">
+<text x="350" y="180">100% cotton</text><text x="350" y="243">4 Medium</text><text x="350" y="306">100 g</text><text x="350" y="369">200 yd / 183 m</text><text x="350" y="432">Example: lay flat to dry</text>
+</g>
+<path d="M57 472h726" fill="none" stroke="#dad0b8" stroke-width="2"/>
+<text x="58" y="509" fill="#4d5848" font-size="23">Category, mass, and length are different measurements.</text>
+</g>
+</svg>
