@@ -44,7 +44,7 @@ export default function PlannerResultCta({ slug }: { slug: string }) {
         Plan the whole project in one place
       </h2>
       <p className="mt-1 text-sm leading-relaxed text-bark-500 dark:text-bark-200">
-        The FiberTools Project Planner on itch has printable pages for project details, yarn, and progress. The planner is $5. Every calculator on this site stays free.
+        The FiberTools Project Planner on itch has printable pages for project details, yarn, and progress. The planner is $5 minimum. Every calculator on this site stays free.
       </p>
       <a
         href="https://yourfriendlydeveloper.itch.io/fibertools-project-planner"
@@ -53,7 +53,7 @@ export default function PlannerResultCta({ slug }: { slug: string }) {
         onClick={handleClick}
         className="mt-3 inline-flex min-h-11 items-center font-semibold text-sage-700 underline underline-offset-2 dark:text-sage-300"
       >
-        Get the $5 project planner on itch
+        Get the project planner on itch ($5+)
       </a>
     </aside>
   );
