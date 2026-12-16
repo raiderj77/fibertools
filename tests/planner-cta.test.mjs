@@ -4,14 +4,14 @@ import test from "node:test";
 
 const componentPath = "src/components/PlannerResultCta.tsx";
 
-test("offers the $5 project planner without gating calculators", () => {
+test("offers the $5 minimum project planner without gating calculators", () => {
   assert.ok(fs.existsSync(componentPath), `Missing ${componentPath}`);
   const source = fs.readFileSync(componentPath, "utf8");
 
   assert.match(source, /Plan the whole project in one place/);
   assert.match(source, /FiberTools Project Planner on itch/);
-  assert.match(source, /The planner is \$5\. Every calculator on this site stays free\./);
-  assert.match(source, /Get the \$5 project planner on itch/);
+  assert.match(source, /The planner is \$5 minimum\. Every calculator on this site stays free\./);
+  assert.match(source, /Get the project planner on itch \(\$5\+\)/);
   assert.match(source, /<a\s+href="https:\/\/yourfriendlydeveloper\.itch\.io\/fibertools-project-planner"\s+target="_blank"\s+rel="noopener noreferrer"/);
   assert.doesNotMatch(source, /—/);
 });
