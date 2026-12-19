@@ -218,6 +218,28 @@
   }
 }
 
+/* Article CTA press feedback (Emil motion cherry-pick, adopted 2026-12-19).
+   Purpose: feedback only. Article text itself gets no motion. Transform only,
+   interruptible CSS transition, strong ease-out, reduced motion drops it. */
+.article-page .btn-primary {
+  transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.article-page .btn-primary:active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .article-page .btn-primary {
+    transition: none;
+  }
+
+  .article-page .btn-primary:active {
+    transform: none;
+  }
+}
+
 /* ── Animations ── */
 
 @keyframes slide-up {
